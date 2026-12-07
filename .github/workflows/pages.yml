@@ -24,7 +24,7 @@ jobs:
           cache: npm
       - run: npm ci
       - uses: actions/configure-pages@v5
-      - run: npx tsc -b && npx vite build --base=/elisa-cose-portfolio/ && node scripts/build-routes.mjs
+      - run: npx tsc -b && npx vite build --base=/ && node scripts/build-routes.mjs
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
